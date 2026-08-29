@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Css</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body>
+    <header class="flex justify-between items-center py-5 px-20 absolute w-full">
+        <nav class="flex gap-5">
+            <p> Home </p>
+            <p> About </p>
+            <p> Products </p>
+            <p> News </p>
+        </nav>
+
+        <img src="./logo.png" alt="" width="100px">
+
+        <div class="flex gap-5">
+            <button class="flex items-center gap-5"> <img src="./cart.svg" alt=""> Add To Cart</button>
+            <button class="bg-[#7D806A] rounded-full py-2 px-8 text-white">Contact Us</button>
+        </div>
+    </header>
+
+    <section style="background-image: url('./bg-1.jpg');" class="h-[100vh] w-full bg-cover bg-no-repeat bg-center">
+        <div class="flex justify-between px-20 items-center h-[100vh]">
+            <div class="w-1/2 ">
+                <p class="text-[#8E6746] uppercase pb-5">tealand</p>
+                <h1 class="text-[#7D806A] text-5xl font-bold pb-5">Fresh from our tea gardens to your cup</h1>
+                <p class=" pb-5">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo enim sit amet magna semper
+                    lacinia.
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo enim sit amet.
+                </p>
+                <button class="bg-[#7D806A] rounded-full py-2 px-8 text-white">Explore</button>
+            </div>
+
+            <img src="./Slide.png" alt="" width="30px">
+        </div>
+    </section>
+</body>
+
+</html>
